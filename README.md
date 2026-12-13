@@ -4,7 +4,24 @@ A Claude Code skill that takes you from an idea to a finished talking-avatar vid
 
 Built and used by [Zentesimal](https://zentesimal.com/?utm_source=github&utm_medium=oss&utm_campaign=ai-avatar-video-automation) for our own videos. Free and MIT-licensed.
 
-![Frames from a test edit made with the skill, with placeholder cameras before any avatar is generated](docs/preview.png)
+![Frames from a short made with the skill: the HeyGen avatar on two cameras, the skill running in Claude Code, step cards and burned-in captions](docs/preview.png)
+
+## Made with it
+
+Both videos were made end to end with this skill. The short explains how it works.
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://www.youtube.com/shorts/C4ARxvq8F_k"><img src="docs/video-short.jpg" width="240" alt="Short: I make videos like this in minutes with Claude"></a><br>
+      <b>Short (41 s):</b> how the skill makes a video
+    </td>
+    <td align="center" valign="top">
+      <a href="https://youtu.be/5n3INshWLbk"><img src="docs/video-long.jpg" width="560" alt="Long video: I built a blog that writes and fixes itself"></a><br>
+      <b>Long YouTube video:</b> two cameras, cards, B-roll and sound
+    </td>
+  </tr>
+</table>
 
 ## Quickstart
 

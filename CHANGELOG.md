@@ -3,6 +3,7 @@
 ## 0.1.1
 
 - The empty profile template (`skills/avatar-video/template/profile/`) now ships. Without it, first-run setup had nothing to copy and the README link was broken.
+- README: frames from a finished short instead of placeholder cameras, and links to two videos made with the skill.
 
 ## 0.1.0
 
