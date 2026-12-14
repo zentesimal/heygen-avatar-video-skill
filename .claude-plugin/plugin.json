@@ -1,10 +1,10 @@
 {
-  "name": "ai-avatar-video-automation",
-  "version": "0.1.1",
+  "name": "heygen-avatar-video-skill",
+  "version": "0.1.2",
   "description": "Make talking-avatar videos and shorts end to end: your script, your voice timed to the word, the whole HyperFrames edit (cuts, cards, captions, B-roll, sound) before any avatar is paid for, HeyGen avatar cameras, and a version for each platform.",
   "author": { "name": "Zentesimal", "url": "https://zentesimal.com" },
-  "homepage": "https://github.com/zentesimal/ai-avatar-video-automation",
-  "repository": "https://github.com/zentesimal/ai-avatar-video-automation",
+  "homepage": "https://github.com/zentesimal/heygen-avatar-video-skill",
+  "repository": "https://github.com/zentesimal/heygen-avatar-video-skill",
   "license": "MIT",
   "keywords": [
     "ai-avatar",
@@ -15,6 +15,9 @@
     "video-editing",
     "hyperframes",
     "claude-code",
-    "skill"
+    "skill",
+    "heygen-api",
+    "talking-avatar",
+    "script-to-video"
   ]
 }

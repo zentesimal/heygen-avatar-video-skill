@@ -1,6 +1,6 @@
 # Contributing
 
-Maintained by [Zentesimal](https://zentesimal.com/?utm_source=github&utm_medium=oss&utm_campaign=ai-avatar-video-automation). Issues and pull requests are welcome; we read every one, usually within a week.
+Maintained by [Zentesimal](https://zentesimal.com/?utm_source=github&utm_medium=oss&utm_campaign=heygen-avatar-video-skill). Issues and pull requests are welcome; we read every one, usually within a week.
 
 ## Run it locally
 

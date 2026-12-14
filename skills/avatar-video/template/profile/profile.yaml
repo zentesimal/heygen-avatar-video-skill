@@ -31,7 +31,7 @@ keys: # how API keys reach the scripts; never pasted in the chat
   method: env # env (environment or a .env file) or a secrets manager that injects them
   run_prefix: '' # e.g. "op run --" or another wrapper, if you use one
 
-# credit adds one line to the descriptions the skill writes: "Made with ai-avatar-video-automation
+# credit adds one line to the descriptions the skill writes: "Made with heygen-avatar-video-skill
 # (open source): <repo link>". false removes it.
 credit: true
 

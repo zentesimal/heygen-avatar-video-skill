@@ -1,8 +1,8 @@
-# AI avatar video automation: talking-avatar videos and shorts with Claude Code
+# HeyGen AI avatar video skill for Claude Code: script to talking-avatar videos and shorts
 
 A Claude Code skill that takes you from an idea to a finished talking-avatar video (a long YouTube video, shorts, or both) with cuts between camera angles, cards, captions, real B-roll and sound, timed to the word. With or without a reference video whose format you want to copy.
 
-Built and used by [Zentesimal](https://zentesimal.com/?utm_source=github&utm_medium=oss&utm_campaign=ai-avatar-video-automation) for our own videos. Free and MIT-licensed.
+Built and used by [Zentesimal](https://zentesimal.com/?utm_source=github&utm_medium=oss&utm_campaign=heygen-avatar-video-skill) for our own videos. Free and MIT-licensed.
 
 ![Frames from a short made with the skill: the HeyGen avatar on two cameras, the skill running in Claude Code, step cards and burned-in captions](docs/preview.png)
 
@@ -28,8 +28,8 @@ Both videos were made end to end with this skill. The short explains how it work
 1. **Install the skill** in Claude Code:
 
    ```
-   /plugin marketplace add zentesimal/ai-avatar-video-automation
-   /plugin install ai-avatar-video-automation@ai-avatar-video-automation
+   /plugin marketplace add zentesimal/heygen-avatar-video-skill
+   /plugin install heygen-avatar-video-skill@heygen-avatar-video-skill
    ```
 
    Or copy `skills/avatar-video/` into `~/.claude/skills/` (every project) or your project's `.claude/skills/`.
@@ -94,9 +94,9 @@ Keys come from your environment or a `.env` file; the skill never asks for them 
 
 ## Built by Zentesimal
 
-[Zentesimal](https://zentesimal.com/?utm_source=github&utm_medium=oss&utm_campaign=ai-avatar-video-automation) builds AI agents that answer and resolve customer support conversations. We make our own videos with this skill, and the examples in [`skills/avatar-video/examples/`](skills/avatar-video/examples/) are real ones.
+[Zentesimal](https://zentesimal.com/?utm_source=github&utm_medium=oss&utm_campaign=heygen-avatar-video-skill) builds AI agents that answer and resolve customer support conversations. We make our own videos with this skill, and the examples in [`skills/avatar-video/examples/`](skills/avatar-video/examples/) are real ones.
 
-The descriptions the skill writes end with one credit line, `Made with ai-avatar-video-automation (open source): <link>`. Set `credit: false` in your `profile.yaml` to remove it. Nothing of ours appears in the video itself.
+The descriptions the skill writes end with one credit line, `Made with heygen-avatar-video-skill (open source): <link>`. Set `credit: false` in your `profile.yaml` to remove it. Nothing of ours appears in the video itself.
 
 ## License
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- The repo is now `zentesimal/heygen-avatar-video-skill` (was `ai-avatar-video-automation`). Old links redirect. The plugin and marketplace are renamed too: if you installed the old name, run `/plugin marketplace add zentesimal/heygen-avatar-video-skill` and `/plugin install heygen-avatar-video-skill@heygen-avatar-video-skill`.
+
 ## 0.1.1
 
 - The empty profile template (`skills/avatar-video/template/profile/`) now ships. Without it, first-run setup had nothing to copy and the README link was broken.

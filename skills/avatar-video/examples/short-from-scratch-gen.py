@@ -260,7 +260,7 @@ s9, e9 = S["l9"], S["l9c"]   # the link card leaves when the front camera return
 html = ('    <div id="os-t" class="tg a" style="left:330px; top:190px; font-size:52px">Open source</div>'
         '<div id="os-l" style="position:absolute; left:90px; right:150px; top:120px; padding:22px 30px; border-radius:28px; background:rgba(20,20,22,0.9); border:2px solid rgba(255,255,255,0.14); opacity:0; z-index:5; font-family:Inter; color:var(--ink)">'
         '<div style="display:flex; align-items:center; gap:18px"><img src="assets/logos/github.svg" style="width:54px; height:54px" />'
-        '<div><div style="font-size:30px; opacity:0.7">github.com/zentesimal</div><div style="font-size:42px; font-weight:700">ai-avatar-video-automation</div></div></div>'
+        '<div><div style="font-size:30px; opacity:0.7">github.com/zentesimal</div><div style="font-size:42px; font-weight:700">heygen-avatar-video-skill</div></div></div>'
         '<div style="margin-top:14px; font-size:34px; font-weight:700; color:var(--accent-2)">Link in the comments &#8595;</div></div>')
 to, tl_ = at(T(9, "open"), s9), at(T(9, "The"), s9)
 js = [POP_IN("#os-t", to), f'    tl.to("#os-t", {{ opacity: 0, duration: 0.2 }}, {round(tl_ - 0.25, 3)});', POP_IN("#os-l", tl_)]

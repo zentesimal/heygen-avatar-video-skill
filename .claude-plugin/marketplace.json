@@ -1,10 +1,10 @@
 {
-  "name": "ai-avatar-video-automation",
+  "name": "heygen-avatar-video-skill",
   "description": "A Claude Code skill that makes talking-avatar videos and shorts end to end.",
   "owner": { "name": "Zentesimal", "url": "https://zentesimal.com" },
   "plugins": [
     {
-      "name": "ai-avatar-video-automation",
+      "name": "heygen-avatar-video-skill",
       "source": "./",
       "description": "Make talking-avatar videos and shorts end to end: your script, your voice timed to the word, the whole HyperFrames edit before any avatar is paid for, HeyGen avatar cameras, and a version for each platform."
     }

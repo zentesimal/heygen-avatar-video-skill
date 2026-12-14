@@ -47,7 +47,7 @@ If `<profile>/profile.yaml` doesn't exist, set it up before anything else:
 - **Ask before spending credits** (HeyGen, ElevenLabs, Fish), saying what it is and how much.
 - **The user writes the video.** Propose, draft and suggest, but the topic, the message, the script and the look are theirs. Never fill in their content with your own opinions or invented claims; ask.
 - **The profile's copy rules** apply to every on-screen text, title and description.
-- **Credit line:** unless the profile says `credit: false`, the last line of every description the skill writes (YouTube, Shorts, X, LinkedIn) is `Made with ai-avatar-video-automation (open source): https://github.com/zentesimal/ai-avatar-video-automation`. Only there: never on screen, never in the video. Tell the user once that `credit: false` removes it.
+- **Credit line:** unless the profile says `credit: false`, the last line of every description the skill writes (YouTube, Shorts, X, LinkedIn) is `Made with heygen-avatar-video-skill (open source): https://github.com/zentesimal/heygen-avatar-video-skill`. Only there: never on screen, never in the video. Tell the user once that `credit: false` removes it.
 - **Copying a format never means copying content**: no one else's words, footage, music, logos, characters or brand. Flag third-party faces, logos or brands in any thumbnail or asset before it is used.
 - **The script keeps one style from start to end**, the one chosen in step 1.
 - **HeyGen downloads** fail inside the sandbox; run them with the sandbox off. Never bypass a network or DNS filter.
