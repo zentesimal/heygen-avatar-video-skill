@@ -55,6 +55,15 @@ You decide what the video says. The skill walks you through the rest, one approv
 
 Nothing is published for you: you get the files and the text, and you post them. Credits are only spent after you say yes, with the amount.
 
+## Guides
+
+- [How to automate HeyGen avatar videos with Claude Code](docs/automate-heygen-videos-with-claude-code.md)
+- [HeyGen MCP in Claude Code: make avatar videos without an API key](docs/heygen-mcp-claude-code.md)
+- [Edit HeyGen avatar videos with HyperFrames](docs/heygen-hyperframes-video-editing.md)
+- [Talking avatar video from a script: write it, voice it and time it to the word](docs/talking-avatar-video-from-script.md)
+- [Add B-roll to AI avatar videos with real screens](docs/add-b-roll-to-ai-avatar-videos.md)
+- [Make YouTube Shorts, Reels and TikToks with an AI avatar](docs/ai-shorts-from-avatar-video.md)
+
 ## Your profile
 
 Everything about you lives outside the skill, in `~/.avatar-video/profile/` (or the folder in `$AVATAR_VIDEO_PROFILE`), so updating the skill never touches it:
