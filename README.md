@@ -1,5 +1,7 @@
 # HeyGen AI avatar video skill for Claude Code: script to talking-avatar videos and shorts
 
+[![skills.sh](https://skills.sh/b/zentesimal/heygen-avatar-video-skill)](https://skills.sh/zentesimal/heygen-avatar-video-skill)
+
 An open-source Claude Code skill that turns your script into a finished HeyGen talking-avatar video (a long YouTube video, shorts, or both) with cuts between camera angles, cards, captions, real B-roll and sound, timed to the word. For founders, marketers and creators who explain their product or ideas on video without filming every take. With or without a reference video whose format you want to copy.
 
 Built and used by [Zentesimal](https://zentesimal.com/?utm_source=github&utm_medium=oss&utm_campaign=heygen-avatar-video-skill) for our own videos. Free and MIT-licensed.
@@ -30,6 +32,12 @@ Both videos were made end to end with this skill. The short explains how it work
    ```
    /plugin marketplace add zentesimal/heygen-avatar-video-skill
    /plugin install heygen-avatar-video-skill@heygen-avatar-video-skill
+   ```
+
+   Or with the [skills CLI](https://skills.sh/docs):
+
+   ```bash
+   npx skills add zentesimal/heygen-avatar-video-skill
    ```
 
    Or copy `skills/avatar-video/` into `~/.claude/skills/` (every project) or your project's `.claude/skills/`.
