@@ -1,8 +1,9 @@
 # Changelog
 
-## 0.1.2
+## 0.1.2 (2026-12-23)
 
 - The repo is now `zentesimal/heygen-avatar-video-skill` (was `ai-avatar-video-automation`). Old links redirect. The plugin and marketplace are renamed too: if you installed the old name, run `/plugin marketplace add zentesimal/heygen-avatar-video-skill` and `/plugin install heygen-avatar-video-skill@heygen-avatar-video-skill`.
+- Install with the [skills CLI](https://skills.sh/docs): `npx skills add zentesimal/heygen-avatar-video-skill`. The README shows the command and a skills.sh badge.
 
 ## 0.1.1
 
